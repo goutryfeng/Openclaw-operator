@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "profiles": {
+    "minimax-cn:default": {
+      "type": "api_key",
+      "provider": "minimax-cn",
+      "key": "sk-cp-Qnzdg7coSphrXuEyt3bmSXvNlJGPuwN0k_egpznrxrmgY6Mz8yC-30N3Gl0Ou5C4tcgphklyYi0-qx_NkoctNAGKqfQyxX3zWUs6kolSAMQgKvu4FvWXx-k"
+    },
+    "minimax-portal:default": {
+      "type": "oauth",
+      "provider": "minimax-portal",
+      "access": "sk-cp-pHo80eqllgd-roboBJVTHoK21MiP7qVnp63aQElC5UcK_hvjwzAbQksn6-jlE__7Bg5xW7zul7_0uPdt7SRVHHoIO-SYn8EyR8OS-i8FyRM60WboNG0k1LY",
+      "refresh": "wur1wxW0nKPsRQPiiTFevLx3JctfdLTd3Ps2yW7pyJM=",
+      "expires": 1805209187295
+    },
+    "moonshot:default": {
+      "type": "api_key",
+      "provider": "moonshot",
+      "key": "sk-RM0Rz1Xe8RfgfNjJ1BBtJ7QP9ad5qizIZy8goc37M88iK3Zo"
+    }
+  },
+  "usageStats": {
+    "minimax-portal:default": {
+      "errorCount": 0,
+      "lastUsed": 1776248646829
+    },
+    "moonshot:default": {
+      "errorCount": 0,
+      "lastFailureAt": 1776248628063,
+      "lastUsed": 1776249143604
+    }
+  }
+}
